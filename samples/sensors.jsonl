@@ -1,0 +1,11 @@
+# Two sensors, one reading per line. ts = epoch milliseconds.
+{"ts": 1766224805000, "key": "sensor-a", "value": 20.0, "id": "e1", "region": "eu"}
+{"ts": 1766224810000, "key": "sensor-b", "value": 30.0, "id": "e2", "region": "eu"}
+{"ts": 1766224825000, "key": "sensor-a", "value": 22.0, "id": "e3", "region": "eu"}
+{"ts": 1766224840000, "key": "sensor-b", "value": 32.0, "id": "e4", "region": "eu"}
+{"ts": 1766224845000, "key": "sensor-a", "value": 24.0, "id": "e5", "region": "eu"}
+{"ts": 1766224870000, "key": "sensor-a", "value": 26.0, "id": "e6", "region": "eu"}
+{"ts": 1766224875000, "key": "sensor-b", "value": 34.0, "id": "e7", "region": "eu"}
+{"ts": 1766224835000, "key": "sensor-a", "value": 99.0, "id": "e8", "region": "eu"}
+{"ts": 1766224930000, "key": "sensor-a", "value": 28.0, "id": "e9", "region": "eu"}
+{"ts": 1766224935000, "key": "sensor-b", "value": 36.0, "id": "e10", "region": "eu"}
